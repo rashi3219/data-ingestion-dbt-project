@@ -1,0 +1,59 @@
+[0m23:49:23.341691 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021974560B60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021977B62240>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021977B62210>]}
+
+
+============================== 23:49:23.361979 | 7c706235-d8af-40d9-92a6-537acff4b482 ==============================
+[0m23:49:23.361979 [info ] [MainThread]: Running with dbt=1.11.8
+[0m23:49:23.367463 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\RAgarwal9\\.dbt', 'invocation_command': 'dbt init netflix', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m23:49:23.453664 [debug] [MainThread]: Starter project path: C:\Users\RAgarwal9\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\include\starter_project
+[0m23:49:23.585453 [info ] [MainThread]: 
+Your new dbt project "netflix" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m23:49:23.588414 [info ] [MainThread]: Setting up your profile.
+[0m23:53:30.583447 [info ] [MainThread]: Profile netflix written to C:\Users\RAgarwal9\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m23:53:30.587360 [debug] [MainThread]: Command `dbt init` succeeded at 23:53:30.586936 after 247.68 seconds
+[0m23:53:30.588381 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021974560B60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002197A2D9670>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021979C0E780>]}
+[0m23:53:30.589387 [debug] [MainThread]: Flushing usage events
+[0m23:53:32.879220 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:15:27.588526 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AF4B03DD00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AF4E5A8320>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AF4EF39E80>]}
+
+
+============================== 00:15:27.612482 | 5cff5e9b-3469-4adc-8cd5-61440dcbb8e0 ==============================
+[0m00:15:27.612482 [info ] [MainThread]: Running with dbt=1.11.8
+[0m00:15:27.612482 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\RAgarwal9\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m00:15:27.612482 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\RAgarwal9\Documents\personal\SNOWFLAKE\dbt\netflixdbt\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m00:15:27.612482 [debug] [MainThread]: Command `dbt run` failed at 00:15:27.612482 after 0.25 seconds
+[0m00:15:27.612482 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AF4DCFAC60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AF4EDCC1D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AF4C747D40>]}
+[0m00:15:27.612482 [debug] [MainThread]: Flushing usage events
+[0m00:15:29.671959 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:59:13.986517 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FCAA9B7BF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FCAAAED100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FCAA365F70>]}
+
+
+============================== 12:59:14.026600 | ab131da5-19f1-4453-b23d-afe5e2f41820 ==============================
+[0m12:59:14.026600 [info ] [MainThread]: Running with dbt=1.11.8
+[0m12:59:14.027938 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\RAgarwal9\\.dbt', 'invocation_command': 'dbt run', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m12:59:14.027938 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\RAgarwal9\Documents\personal\SNOWFLAKE\dbt\netflixdbt\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m12:59:14.044743 [debug] [MainThread]: Command `dbt run` failed at 12:59:14.042057 after 1.30 seconds
+[0m12:59:14.046379 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FCAAFBAC90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FCAA9B7BF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FCAA9B6F00>]}
+[0m12:59:14.046379 [debug] [MainThread]: Flushing usage events
+[0m12:59:17.236309 [debug] [MainThread]: An error was encountered while trying to flush usage events

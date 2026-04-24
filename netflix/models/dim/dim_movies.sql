@@ -1,0 +1,10 @@
+WITH dim_movies AS(
+    SELECT * FROM {{ ref('src_movies') }}
+)
+
+SELECT 
+movie_id,
+INITCAP(TRIM(TITLE)) AS MOVIE_TITLE,
+SPLIT(GENRES,'|') AS GENRES_ARRAY,
+GENRES
+FROM DIM_MOVIES
